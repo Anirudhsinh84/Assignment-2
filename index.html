@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Anirudhsinh Gohil — Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!--Skip to main content-->
+    <a href="#main" class="skip-link">Skip to main content</a>
+
+    <header role="banner">
+      <nav role="navigation" aria-label="Main Navigation" class="navbar">
+        <h1 class="site-title">Anirudhsinh Gohil Portfolio</h1>
+        <button
+          class="nav-toggle"
+          aria-controls="main-menu"
+          aria-expanded="false"
+        >
+          ☰ Menu
+        </button>
+        <ul id="main-menu" class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main" role="main">
+      <section id="about" aria-labelledby="about-heading">
+        <h2 id="about-heading">About Me</h2>
+        <p>
+          Hello! I am a full stack developer aspiring to be a database manager
+          at top companies like Google, Amazon, Apple, Samsung and many more. My
+          hobbies are playing cricket, watching movies and hanging out with
+          friends.
+        </p>
+      </section>
+
+      <section id="projects" aria-labelledby="projects-heading">
+        <h2 id="projects-heading">Projects</h2>
+        <div class="projects-container">
+          <article class="project-card">
+            <img
+              src="assets/project1.png"
+              alt="Screenshot of Project One"
+              class="responsive-img"
+            />
+            <h3>Project One</h3>
+            <p>A sample description of my first project.</p>
+          </article>
+
+          <article class="project-card">
+            <img
+              src="assets/project2.png"
+              alt="Screenshot of Project Two"
+              class="responsive-img"
+            />
+            <h3>Project Two</h3>
+            <p>A sample description of my second project.</p>
+          </article>
+
+          <article class="project-card">
+            <img
+              src="assets/project1.png"
+              alt="Screenshot of Project Three"
+              class="responsive-img"
+            />
+            <h3>Project Three</h3>
+            <p>A sample description of another project.</p>
+          </article>
+
+          <article class="project-card">
+            <img
+              src="assets/project2.png"
+              alt="Screenshot of Project Four"
+              class="responsive-img"
+            />
+            <h3>Project Four</h3>
+            <p>A sample description of another project.</p>
+          </article>
+
+          <article class="project-card">
+            <img
+              src="assets/project1.png"
+              alt="Screenshot of Project Five"
+              class="responsive-img"
+            />
+            <h3>Project Five</h3>
+            <p>A sample description of another project.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" aria-labelledby="contact-heading">
+        <h2 id="contact-heading">Contact</h2>
+        <p>
+          Email me at:
+          <a href="mailto:anirudhsinhgohil@gmail.com"
+            >anirudhsinhgohil@gmail.com</a
+          >
+        </p>
+      </section>
+    </main>
+
+    <footer role="contentinfo">
+      <p>© 2025 Anirudhsinh Gohil Portfolio</p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
